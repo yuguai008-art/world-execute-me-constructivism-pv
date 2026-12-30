@@ -1,0 +1,32 @@
+{
+  "name": "world-execute-me-constructivism-pv",
+  "version": "1.0.0",
+  "description": "《world.execute(me);》星辰新构成主义 × 三色丝网版画纯代码动态文字 PV（Frame = f(t) / WebCodecs GPU 1080p60 零拷贝导出）",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "world-execute-me",
+    "mili",
+    "kinetic-typography",
+    "constructivism",
+    "canvas-2d",
+    "webcodecs",
+    "generative-art",
+    "music-video",
+    "pv"
+  ],
+  "scripts": {
+    "preview": "node export/server.mjs",
+    "sheet": "node export/export.mjs --sheet qa/preview_sheet.png --width 640 --height 360 --cols 4 --times 1.25,21.40,47.48,74.20,91.48,95.12,102.56,115.35,137.80,158.90,183.95,188.04",
+    "export:1080p60": "node export/export.mjs --out out/WORLD_EXECUTE_ME_CONSTRUCTIVISM_1080p60.mp4",
+    "export:silent": "node export/export.mjs --noAudio --out out/WORLD_EXECUTE_ME_CONSTRUCTIVISM_SILENT_1080p60.mp4",
+    "prep:assets": "node tools/prep_assets.mjs"
+  },
+  "dependencies": {
+    "playwright-core": "^1.51.0",
+    "three": "^0.188.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

@@ -1,0 +1,25 @@
+# 依赖与构建产物
+node_modules/
+out/
+qa/
+*.h264
+*.mp4
+*.log
+
+# 受版权保护的音频文件（请用户自行准备合法副本，切勿提交至版本库）
+assets/audio/*.wav
+assets/audio/*.mp3
+assets/audio/*.flac
+assets/audio/*.m4a
+assets/audio/*.ogg
+assets/audio/*.aac
+
+# 离线去背原画临时目录（仓库已内置去背后的 cutout PNG）
+assets/prints/raw/
+
+# 系统与编辑器杂项
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
