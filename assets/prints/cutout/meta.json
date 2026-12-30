@@ -1,0 +1,72 @@
+{
+  "v4_01_eye_cover": {
+    "w": 1152,
+    "h": 1152,
+    "aspect": 1
+  },
+  "v4_02_reach_side": {
+    "w": 1115,
+    "h": 1064,
+    "aspect": 1.0479
+  },
+  "v4_03_kneel_profile": {
+    "w": 1046,
+    "h": 1016,
+    "aspect": 1.0295
+  },
+  "v4_04_freefall": {
+    "w": 1029,
+    "h": 1109,
+    "aspect": 0.9279
+  },
+  "v4_05_sit_tangent": {
+    "w": 705,
+    "h": 1127,
+    "aspect": 0.6256
+  },
+  "v4_06_tabby_cat": {
+    "w": 611,
+    "h": 1115,
+    "aspect": 0.548
+  },
+  "v4_07_cathedral_back": {
+    "w": 643,
+    "h": 1119,
+    "aspect": 0.5746
+  },
+  "v4_08_love_embrace": {
+    "w": 893,
+    "h": 1098,
+    "aspect": 0.8133
+  },
+  "v4_09_moon_step": {
+    "w": 690,
+    "h": 1135,
+    "aspect": 0.6079
+  },
+  "v4_10_glass_palm": {
+    "w": 1152,
+    "h": 1152,
+    "aspect": 1
+  },
+  "v4_11_duality_spin": {
+    "w": 892,
+    "h": 1121,
+    "aspect": 0.7957
+  },
+  "v4_12_disheartened_cry": {
+    "w": 1152,
+    "h": 1152,
+    "aspect": 1
+  },
+  "v4_13_override_command": {
+    "w": 1138,
+    "h": 1145,
+    "aspect": 0.9939
+  },
+  "v4_14_farewell_wave": {
+    "w": 626,
+    "h": 1118,
+    "aspect": 0.5599
+  }
+}

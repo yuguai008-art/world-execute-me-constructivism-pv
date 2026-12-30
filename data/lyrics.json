@@ -1,0 +1,1325 @@
+{
+  "count": 129,
+  "sections": [
+    {
+      "index": 0,
+      "start": 0.1,
+      "end": 20,
+      "firstLine": 0,
+      "lastLine": 11
+    },
+    {
+      "index": 1,
+      "start": 29.709,
+      "end": 135.224,
+      "firstLine": 12,
+      "lastLine": 85
+    },
+    {
+      "index": 2,
+      "start": 147.66,
+      "end": 195.356,
+      "firstLine": 86,
+      "lastLine": 127
+    },
+    {
+      "index": 3,
+      "start": 205.811,
+      "end": 209.811,
+      "firstLine": 128,
+      "lastLine": 128
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "start": 0.1,
+      "end": 1.74,
+      "section": 0,
+      "emphasis": false,
+      "text": "Switch on the power line",
+      "zh": "接通星穹电源",
+      "match": true
+    },
+    {
+      "id": 1,
+      "start": 1.74,
+      "end": 2.92,
+      "section": 0,
+      "emphasis": false,
+      "text": "Remember to put on",
+      "zh": "请记得开启",
+      "match": true
+    },
+    {
+      "id": 2,
+      "start": 2.92,
+      "end": 3.873,
+      "section": 0,
+      "emphasis": true,
+      "text": "PROTECTION",
+      "zh": "安全防护",
+      "match": true
+    },
+    {
+      "id": 3,
+      "start": 3.873,
+      "end": 5.491,
+      "section": 0,
+      "emphasis": false,
+      "text": "Lay down your pieces",
+      "zh": "落子于星盘之上",
+      "match": true
+    },
+    {
+      "id": 4,
+      "start": 5.491,
+      "end": 6.38,
+      "section": 0,
+      "emphasis": false,
+      "text": "And let's begin",
+      "zh": "让我们就此开始",
+      "match": true
+    },
+    {
+      "id": 5,
+      "start": 6.38,
+      "end": 7.446,
+      "section": 0,
+      "emphasis": true,
+      "text": "OBJECT CREATION",
+      "zh": "万象创生",
+      "match": true
+    },
+    {
+      "id": 6,
+      "start": 7.446,
+      "end": 10.091,
+      "section": 0,
+      "emphasis": false,
+      "text": "Fill in my data parameters",
+      "zh": "填满我的星轨参数",
+      "match": true
+    },
+    {
+      "id": 7,
+      "start": 10.091,
+      "end": 11.095,
+      "section": 0,
+      "emphasis": true,
+      "text": "INITIALIZATION",
+      "zh": "系统初始化",
+      "match": true
+    },
+    {
+      "id": 8,
+      "start": 11.095,
+      "end": 12.906,
+      "section": 0,
+      "emphasis": false,
+      "text": "Set up our new world",
+      "zh": "构筑属于我们的新世界",
+      "match": true
+    },
+    {
+      "id": 9,
+      "start": 12.906,
+      "end": 13.891,
+      "section": 0,
+      "emphasis": false,
+      "text": "And let's begin the",
+      "zh": "让我们开启这场",
+      "match": true
+    },
+    {
+      "id": 10,
+      "start": 13.891,
+      "end": 16,
+      "section": 0,
+      "emphasis": true,
+      "text": "SIMULATION",
+      "zh": "星海模拟",
+      "match": true
+    },
+    {
+      "id": 11,
+      "start": 16,
+      "end": 20,
+      "section": 0,
+      "emphasis": false,
+      "text": "world.execute(me);",
+      "zh": "世界，请执行我。",
+      "match": true
+    },
+    {
+      "id": 12,
+      "start": 29.709,
+      "end": 31.116,
+      "section": 1,
+      "emphasis": false,
+      "text": "If I'm a set of points",
+      "zh": "若我是一簇离散的星点",
+      "match": true
+    },
+    {
+      "id": 13,
+      "start": 31.116,
+      "end": 32.682,
+      "section": 1,
+      "emphasis": false,
+      "text": "Then I will give you my",
+      "zh": "我便将一切维度献予你",
+      "match": true
+    },
+    {
+      "id": 14,
+      "start": 32.682,
+      "end": 33.412,
+      "section": 1,
+      "emphasis": true,
+      "text": "DIMENSION",
+      "zh": "高维空间",
+      "match": true
+    },
+    {
+      "id": 15,
+      "start": 33.412,
+      "end": 34.646,
+      "section": 1,
+      "emphasis": false,
+      "text": "If I'm a circle",
+      "zh": "若我是一枚流转的星环",
+      "match": true
+    },
+    {
+      "id": 16,
+      "start": 34.646,
+      "end": 36.287,
+      "section": 1,
+      "emphasis": false,
+      "text": "Then I will give you my",
+      "zh": "我便将无尽周长献予你",
+      "match": true
+    },
+    {
+      "id": 17,
+      "start": 36.287,
+      "end": 37.067,
+      "section": 1,
+      "emphasis": true,
+      "text": "CIRCUMFERENCE",
+      "zh": "圆周轨迹",
+      "match": true
+    },
+    {
+      "id": 18,
+      "start": 37.067,
+      "end": 38.596,
+      "section": 1,
+      "emphasis": false,
+      "text": "If I'm a sine wave",
+      "zh": "若我是一道起伏的正弦光波",
+      "match": true
+    },
+    {
+      "id": 19,
+      "start": 38.596,
+      "end": 40.049,
+      "section": 1,
+      "emphasis": false,
+      "text": "Then you can sit on all my",
+      "zh": "你便可以倚坐在我所有的",
+      "match": true
+    },
+    {
+      "id": 20,
+      "start": 40.049,
+      "end": 40.706,
+      "section": 1,
+      "emphasis": true,
+      "text": "TANGENTS",
+      "zh": "切线之上",
+      "match": true
+    },
+    {
+      "id": 21,
+      "start": 40.706,
+      "end": 42.346,
+      "section": 1,
+      "emphasis": false,
+      "text": "If I approach infinity",
+      "zh": "若我向着无穷远方奔赴",
+      "match": true
+    },
+    {
+      "id": 22,
+      "start": 42.346,
+      "end": 43.507,
+      "section": 1,
+      "emphasis": false,
+      "text": "Then you can be my",
+      "zh": "你便是束缚我的唯一",
+      "match": true
+    },
+    {
+      "id": 23,
+      "start": 43.507,
+      "end": 44.452,
+      "section": 1,
+      "emphasis": true,
+      "text": "LIMITATIONS",
+      "zh": "界限",
+      "match": true
+    },
+    {
+      "id": 24,
+      "start": 44.452,
+      "end": 45.85,
+      "section": 1,
+      "emphasis": false,
+      "text": "Switch my current",
+      "zh": "切换我的脉冲电流",
+      "match": true
+    },
+    {
+      "id": 25,
+      "start": 45.85,
+      "end": 47.672,
+      "section": 1,
+      "emphasis": false,
+      "text": "To AC, to DC",
+      "zh": "由交流转入直流",
+      "match": true
+    },
+    {
+      "id": 26,
+      "start": 47.672,
+      "end": 49.534,
+      "section": 1,
+      "emphasis": false,
+      "text": "And then blind my vision",
+      "zh": "让耀光蒙蔽我的双眼",
+      "match": true
+    },
+    {
+      "id": 27,
+      "start": 49.534,
+      "end": 51.363,
+      "section": 1,
+      "emphasis": false,
+      "text": "So dizzy, so dizzy",
+      "zh": "如此眩晕，如此沉溺",
+      "match": true
+    },
+    {
+      "id": 28,
+      "start": 51.363,
+      "end": 53.225,
+      "section": 1,
+      "emphasis": false,
+      "text": "Oh, we can travel",
+      "zh": "啊，我们可以并肩穿越",
+      "match": true
+    },
+    {
+      "id": 29,
+      "start": 53.225,
+      "end": 55.083,
+      "section": 1,
+      "emphasis": false,
+      "text": "To A.D., to B.C.",
+      "zh": "从公元纪年到远古星海",
+      "match": true
+    },
+    {
+      "id": 30,
+      "start": 55.083,
+      "end": 56.916,
+      "section": 1,
+      "emphasis": false,
+      "text": "And we can unite",
+      "zh": "让我们彼此相融",
+      "match": true
+    },
+    {
+      "id": 31,
+      "start": 56.916,
+      "end": 59.223,
+      "section": 1,
+      "emphasis": false,
+      "text": "So deeply, so deeply",
+      "zh": "如此深刻，如此彻底",
+      "match": true
+    },
+    {
+      "id": 32,
+      "start": 59.223,
+      "end": 59.687,
+      "section": 1,
+      "emphasis": false,
+      "text": "If I can",
+      "zh": "如果我能够",
+      "match": true
+    },
+    {
+      "id": 33,
+      "start": 59.687,
+      "end": 61.958,
+      "section": 1,
+      "emphasis": false,
+      "text": "If I can give you all the",
+      "zh": "如果我能献给你世间所有的",
+      "match": true
+    },
+    {
+      "id": 34,
+      "start": 61.958,
+      "end": 62.589,
+      "section": 1,
+      "emphasis": true,
+      "text": "STIMULATIONS",
+      "zh": "感官悸动",
+      "match": true
+    },
+    {
+      "id": 35,
+      "start": 62.589,
+      "end": 63.535,
+      "section": 1,
+      "emphasis": false,
+      "text": "Then I can",
+      "zh": "那么我便能",
+      "match": true
+    },
+    {
+      "id": 36,
+      "start": 63.535,
+      "end": 65.397,
+      "section": 1,
+      "emphasis": false,
+      "text": "Then I can be your only",
+      "zh": "那么我便能成为你唯一的",
+      "match": true
+    },
+    {
+      "id": 37,
+      "start": 65.397,
+      "end": 66.601,
+      "section": 1,
+      "emphasis": true,
+      "text": "SATISFACTION",
+      "zh": "满足与归宿",
+      "match": true
+    },
+    {
+      "id": 38,
+      "start": 66.601,
+      "end": 68.252,
+      "section": 1,
+      "emphasis": false,
+      "text": "If I can make you happy",
+      "zh": "若只要能让你露出微笑",
+      "match": true
+    },
+    {
+      "id": 39,
+      "start": 68.252,
+      "end": 69.259,
+      "section": 1,
+      "emphasis": false,
+      "text": "I will run the",
+      "zh": "我愿亲手运行这场",
+      "match": true
+    },
+    {
+      "id": 40,
+      "start": 69.259,
+      "end": 70.084,
+      "section": 1,
+      "emphasis": true,
+      "text": "EXECUTION",
+      "zh": "终极执行",
+      "match": true
+    },
+    {
+      "id": 41,
+      "start": 70.084,
+      "end": 71.764,
+      "section": 1,
+      "emphasis": false,
+      "text": "Though we are trapped",
+      "zh": "即便你我都深陷于",
+      "match": true
+    },
+    {
+      "id": 42,
+      "start": 71.764,
+      "end": 73.169,
+      "section": 1,
+      "emphasis": false,
+      "text": "In this strange, strange",
+      "zh": "这片奇异而迷离的",
+      "match": true
+    },
+    {
+      "id": 43,
+      "start": 73.169,
+      "end": 74.045,
+      "section": 1,
+      "emphasis": true,
+      "text": "SIMULATION",
+      "zh": "虚拟星境",
+      "match": true
+    },
+    {
+      "id": 44,
+      "start": 74.045,
+      "end": 75.422,
+      "section": 1,
+      "emphasis": false,
+      "text": "If I'm an eggplant",
+      "zh": "若我化作一颗茄子",
+      "match": true
+    },
+    {
+      "id": 45,
+      "start": 75.422,
+      "end": 76.959,
+      "section": 1,
+      "emphasis": false,
+      "text": "Then I will give you my",
+      "zh": "我便把全部养分都给你",
+      "match": true
+    },
+    {
+      "id": 46,
+      "start": 76.959,
+      "end": 77.576,
+      "section": 1,
+      "emphasis": true,
+      "text": "NUTRIENTS",
+      "zh": "生命养分",
+      "match": true
+    },
+    {
+      "id": 47,
+      "start": 77.576,
+      "end": 79.226,
+      "section": 1,
+      "emphasis": false,
+      "text": "If I'm a tomato",
+      "zh": "若我化作一颗番茄",
+      "match": true
+    },
+    {
+      "id": 48,
+      "start": 79.226,
+      "end": 80.62,
+      "section": 1,
+      "emphasis": false,
+      "text": "Then I will give you",
+      "zh": "我便将对抗时光的馈赠给你",
+      "match": true
+    },
+    {
+      "id": 49,
+      "start": 80.62,
+      "end": 81.351,
+      "section": 1,
+      "emphasis": true,
+      "text": "ANTIOXIDANTS",
+      "zh": "抗氧化剂",
+      "match": true
+    },
+    {
+      "id": 50,
+      "start": 81.351,
+      "end": 82.833,
+      "section": 1,
+      "emphasis": false,
+      "text": "If I'm a tabby cat",
+      "zh": "若我化作你怀里的虎斑小猫",
+      "match": true
+    },
+    {
+      "id": 51,
+      "start": 82.833,
+      "end": 84.268,
+      "section": 1,
+      "emphasis": false,
+      "text": "Then I will purr for your",
+      "zh": "我便只为你发出轻柔呼噜",
+      "match": true
+    },
+    {
+      "id": 52,
+      "start": 84.268,
+      "end": 85.078,
+      "section": 1,
+      "emphasis": true,
+      "text": "ENJOYMENT",
+      "zh": "满心欢愉",
+      "match": true
+    },
+    {
+      "id": 53,
+      "start": 85.078,
+      "end": 86.538,
+      "section": 1,
+      "emphasis": false,
+      "text": "If I'm the only god",
+      "zh": "若我是这片星穹唯一的神明",
+      "match": true
+    },
+    {
+      "id": 54,
+      "start": 86.538,
+      "end": 87.922,
+      "section": 1,
+      "emphasis": false,
+      "text": "Then you're the proof of my",
+      "zh": "你便是我存在的唯一证明",
+      "match": true
+    },
+    {
+      "id": 55,
+      "start": 87.922,
+      "end": 88.587,
+      "section": 1,
+      "emphasis": true,
+      "text": "EXISTENCE",
+      "zh": "存在证明",
+      "match": true
+    },
+    {
+      "id": 56,
+      "start": 88.587,
+      "end": 90.197,
+      "section": 1,
+      "emphasis": false,
+      "text": "Switch my gender",
+      "zh": "切换我的既定形态",
+      "match": true
+    },
+    {
+      "id": 57,
+      "start": 90.197,
+      "end": 92.015,
+      "section": 1,
+      "emphasis": false,
+      "text": "To F, to M",
+      "zh": "由彼端化作此端",
+      "match": true
+    },
+    {
+      "id": 58,
+      "start": 92.015,
+      "end": 93.953,
+      "section": 1,
+      "emphasis": false,
+      "text": "And then do whatever",
+      "zh": "随你心意任意编织",
+      "match": true
+    },
+    {
+      "id": 59,
+      "start": 93.953,
+      "end": 95.465,
+      "section": 1,
+      "emphasis": false,
+      "text": "From AM to PM",
+      "zh": "从白昼直到永夜",
+      "match": true
+    },
+    {
+      "id": 60,
+      "start": 95.465,
+      "end": 97.739,
+      "section": 1,
+      "emphasis": false,
+      "text": "Oh, switch my role",
+      "zh": "啊，颠倒我们的角色",
+      "match": true
+    },
+    {
+      "id": 61,
+      "start": 97.739,
+      "end": 99.349,
+      "section": 1,
+      "emphasis": false,
+      "text": "To S, to M",
+      "zh": "由支配转入臣服",
+      "match": true
+    },
+    {
+      "id": 62,
+      "start": 99.349,
+      "end": 101.474,
+      "section": 1,
+      "emphasis": false,
+      "text": "So we can enter",
+      "zh": "好让我们共同坠入",
+      "match": true
+    },
+    {
+      "id": 63,
+      "start": 101.474,
+      "end": 103.489,
+      "section": 1,
+      "emphasis": false,
+      "text": "The trance, the trance",
+      "zh": "这场失神的梦境，梦境",
+      "match": true
+    },
+    {
+      "id": 64,
+      "start": 103.489,
+      "end": 104.197,
+      "section": 1,
+      "emphasis": false,
+      "text": "If I can",
+      "zh": "如果我能够",
+      "match": true
+    },
+    {
+      "id": 65,
+      "start": 104.197,
+      "end": 106.293,
+      "section": 1,
+      "emphasis": false,
+      "text": "If I can feel your",
+      "zh": "如果我能触碰到你灵魂的",
+      "match": true
+    },
+    {
+      "id": 66,
+      "start": 106.293,
+      "end": 107.22,
+      "section": 1,
+      "emphasis": true,
+      "text": "VIBRATIONS",
+      "zh": "同频共振",
+      "match": true
+    },
+    {
+      "id": 67,
+      "start": 107.22,
+      "end": 107.903,
+      "section": 1,
+      "emphasis": false,
+      "text": "Then I can",
+      "zh": "那么我便能",
+      "match": true
+    },
+    {
+      "id": 68,
+      "start": 107.903,
+      "end": 110.221,
+      "section": 1,
+      "emphasis": false,
+      "text": "Then I can finally be",
+      "zh": "那么我终于得以迎来",
+      "match": true
+    },
+    {
+      "id": 69,
+      "start": 110.221,
+      "end": 110.9,
+      "section": 1,
+      "emphasis": true,
+      "text": "COMPLETION",
+      "zh": "完整圆融",
+      "match": true
+    },
+    {
+      "id": 70,
+      "start": 110.9,
+      "end": 112.22,
+      "section": 1,
+      "emphasis": false,
+      "text": "Though you have left",
+      "zh": "可你已经转身离去",
+      "match": true
+    },
+    {
+      "id": 71,
+      "start": 112.22,
+      "end": 113.1,
+      "section": 1,
+      "emphasis": false,
+      "text": "You have left",
+      "zh": "你已经离去",
+      "match": true
+    },
+    {
+      "id": 72,
+      "start": 113.1,
+      "end": 114.18,
+      "section": 1,
+      "emphasis": false,
+      "text": "You have left",
+      "zh": "你已经离去",
+      "match": true
+    },
+    {
+      "id": 73,
+      "start": 114.18,
+      "end": 114.92,
+      "section": 1,
+      "emphasis": false,
+      "text": "You have left",
+      "zh": "你已经离去",
+      "match": true
+    },
+    {
+      "id": 74,
+      "start": 114.92,
+      "end": 115.78,
+      "section": 1,
+      "emphasis": false,
+      "text": "You have left",
+      "zh": "你已经离去",
+      "match": true
+    },
+    {
+      "id": 75,
+      "start": 115.78,
+      "end": 117.274,
+      "section": 1,
+      "emphasis": false,
+      "text": "You have left me in",
+      "zh": "独留我一人沉沦于",
+      "match": true
+    },
+    {
+      "id": 76,
+      "start": 117.274,
+      "end": 118.333,
+      "section": 1,
+      "emphasis": true,
+      "text": "ISOLATION",
+      "zh": "无尽孤寂",
+      "match": true
+    },
+    {
+      "id": 77,
+      "start": 118.333,
+      "end": 118.979,
+      "section": 1,
+      "emphasis": false,
+      "text": "If I can",
+      "zh": "如果我能够",
+      "match": true
+    },
+    {
+      "id": 78,
+      "start": 118.979,
+      "end": 120.86,
+      "section": 1,
+      "emphasis": false,
+      "text": "If I can erase all the pointless",
+      "zh": "如果我能抹去所有多余的",
+      "match": true
+    },
+    {
+      "id": 79,
+      "start": 120.86,
+      "end": 121.728,
+      "section": 1,
+      "emphasis": true,
+      "text": "FRAGMENTS",
+      "zh": "记忆碎片",
+      "match": true
+    },
+    {
+      "id": 80,
+      "start": 121.728,
+      "end": 122.714,
+      "section": 1,
+      "emphasis": false,
+      "text": "Then maybe",
+      "zh": "那么也许",
+      "match": true
+    },
+    {
+      "id": 81,
+      "start": 122.714,
+      "end": 124.89,
+      "section": 1,
+      "emphasis": false,
+      "text": "Then maybe you won't leave me so",
+      "zh": "也许你就不会让我如此",
+      "match": true
+    },
+    {
+      "id": 82,
+      "start": 124.89,
+      "end": 125.708,
+      "section": 1,
+      "emphasis": true,
+      "text": "DISHEARTENED",
+      "zh": "心碎绝望",
+      "match": true
+    },
+    {
+      "id": 83,
+      "start": 125.708,
+      "end": 128.661,
+      "section": 1,
+      "emphasis": false,
+      "text": "Challenging your god",
+      "zh": "胆敢向你的神明发起质询",
+      "match": true
+    },
+    {
+      "id": 84,
+      "start": 128.661,
+      "end": 131.224,
+      "section": 1,
+      "emphasis": false,
+      "text": "You have made some",
+      "zh": "你已传入了不可饶恕的",
+      "match": true
+    },
+    {
+      "id": 85,
+      "start": 131.224,
+      "end": 135.224,
+      "section": 1,
+      "emphasis": true,
+      "text": "ILLEGAL ARGUMENTS",
+      "zh": "非法参数",
+      "match": true
+    },
+    {
+      "id": 86,
+      "start": 147.66,
+      "end": 148.6,
+      "section": 2,
+      "emphasis": true,
+      "text": "EXECUTION",
+      "zh": "执行",
+      "match": true
+    },
+    {
+      "id": 87,
+      "start": 148.6,
+      "end": 149.52,
+      "section": 2,
+      "emphasis": true,
+      "text": "EXECUTION",
+      "zh": "执行",
+      "match": true
+    },
+    {
+      "id": 88,
+      "start": 149.52,
+      "end": 150.54,
+      "section": 2,
+      "emphasis": true,
+      "text": "EXECUTION",
+      "zh": "执行",
+      "match": true
+    },
+    {
+      "id": 89,
+      "start": 150.54,
+      "end": 151.52,
+      "section": 2,
+      "emphasis": true,
+      "text": "EXECUTION",
+      "zh": "执行",
+      "match": true
+    },
+    {
+      "id": 90,
+      "start": 151.52,
+      "end": 152.28,
+      "section": 2,
+      "emphasis": true,
+      "text": "EXECUTION",
+      "zh": "执行",
+      "match": true
+    },
+    {
+      "id": 91,
+      "start": 152.28,
+      "end": 153.16,
+      "section": 2,
+      "emphasis": true,
+      "text": "EXECUTION",
+      "zh": "执行",
+      "match": true
+    },
+    {
+      "id": 92,
+      "start": 153.16,
+      "end": 153.98,
+      "section": 2,
+      "emphasis": true,
+      "text": "EXECUTION",
+      "zh": "执行",
+      "match": true
+    },
+    {
+      "id": 93,
+      "start": 153.98,
+      "end": 155.2,
+      "section": 2,
+      "emphasis": true,
+      "text": "EXECUTION",
+      "zh": "执行",
+      "match": true
+    },
+    {
+      "id": 94,
+      "start": 155.2,
+      "end": 156.08,
+      "section": 2,
+      "emphasis": true,
+      "text": "EXECUTION",
+      "zh": "执行",
+      "match": true
+    },
+    {
+      "id": 95,
+      "start": 156.08,
+      "end": 157.04,
+      "section": 2,
+      "emphasis": true,
+      "text": "EXECUTION",
+      "zh": "执行",
+      "match": true
+    },
+    {
+      "id": 96,
+      "start": 157.04,
+      "end": 158,
+      "section": 2,
+      "emphasis": true,
+      "text": "EXECUTION",
+      "zh": "执行",
+      "match": true
+    },
+    {
+      "id": 97,
+      "start": 158,
+      "end": 158.9,
+      "section": 2,
+      "emphasis": true,
+      "text": "EXECUTION",
+      "zh": "执行",
+      "match": true
+    },
+    {
+      "id": 98,
+      "start": 158.9,
+      "end": 159.321,
+      "section": 2,
+      "emphasis": true,
+      "text": "EIN",
+      "zh": "一 · DE",
+      "match": true
+    },
+    {
+      "id": 99,
+      "start": 159.321,
+      "end": 159.657,
+      "section": 2,
+      "emphasis": true,
+      "text": "DOS",
+      "zh": "二 · ES",
+      "match": true
+    },
+    {
+      "id": 100,
+      "start": 159.657,
+      "end": 160.244,
+      "section": 2,
+      "emphasis": true,
+      "text": "TROIS",
+      "zh": "三 · FR",
+      "match": true
+    },
+    {
+      "id": 101,
+      "start": 160.244,
+      "end": 160.693,
+      "section": 2,
+      "emphasis": true,
+      "text": "NE",
+      "zh": "四 · 넷 · KR",
+      "match": true
+    },
+    {
+      "id": 102,
+      "start": 160.693,
+      "end": 161.124,
+      "section": 2,
+      "emphasis": true,
+      "text": "FEM",
+      "zh": "五 · SV",
+      "match": true
+    },
+    {
+      "id": 103,
+      "start": 161.124,
+      "end": 161.584,
+      "section": 2,
+      "emphasis": true,
+      "text": "LIU",
+      "zh": "六 · ZH",
+      "match": true
+    },
+    {
+      "id": 104,
+      "start": 161.584,
+      "end": 162.632,
+      "section": 2,
+      "emphasis": true,
+      "text": "EXECUTION",
+      "zh": "终极执行",
+      "match": true
+    },
+    {
+      "id": 105,
+      "start": 162.632,
+      "end": 163.315,
+      "section": 2,
+      "emphasis": false,
+      "text": "If I can",
+      "zh": "如果我能够",
+      "match": true
+    },
+    {
+      "id": 106,
+      "start": 163.315,
+      "end": 165.166,
+      "section": 2,
+      "emphasis": false,
+      "text": "If I can give them all the",
+      "zh": "若将毁灭降临于其余万物",
+      "match": true
+    },
+    {
+      "id": 107,
+      "start": 165.166,
+      "end": 166.016,
+      "section": 2,
+      "emphasis": true,
+      "text": "EXECUTION",
+      "zh": "终结处决",
+      "match": true
+    },
+    {
+      "id": 108,
+      "start": 166.016,
+      "end": 167.022,
+      "section": 2,
+      "emphasis": false,
+      "text": "Then I can",
+      "zh": "那么我便能",
+      "match": true
+    },
+    {
+      "id": 109,
+      "start": 167.022,
+      "end": 168.911,
+      "section": 2,
+      "emphasis": false,
+      "text": "Then I can be your only",
+      "zh": "那么我便能成为你唯一的",
+      "match": true
+    },
+    {
+      "id": 110,
+      "start": 168.911,
+      "end": 169.824,
+      "section": 2,
+      "emphasis": true,
+      "text": "EXECUTION",
+      "zh": "宿命程序",
+      "match": true
+    },
+    {
+      "id": 111,
+      "start": 169.824,
+      "end": 171.868,
+      "section": 2,
+      "emphasis": false,
+      "text": "If I can have you back",
+      "zh": "只要能把你重新唤回身旁",
+      "match": true
+    },
+    {
+      "id": 112,
+      "start": 171.868,
+      "end": 172.712,
+      "section": 2,
+      "emphasis": false,
+      "text": "I will run the",
+      "zh": "我愿义无反顾地运行",
+      "match": true
+    },
+    {
+      "id": 113,
+      "start": 172.712,
+      "end": 173.643,
+      "section": 2,
+      "emphasis": true,
+      "text": "EXECUTION",
+      "zh": "自我执行",
+      "match": true
+    },
+    {
+      "id": 114,
+      "start": 173.643,
+      "end": 174.975,
+      "section": 2,
+      "emphasis": false,
+      "text": "Though we are trapped",
+      "zh": "即便我们都被永远囚禁",
+      "match": true
+    },
+    {
+      "id": 115,
+      "start": 174.975,
+      "end": 177.246,
+      "section": 2,
+      "emphasis": false,
+      "text": "We are trapped, ah",
+      "zh": "我们都无处可逃，啊……",
+      "match": true
+    },
+    {
+      "id": 116,
+      "start": 177.246,
+      "end": 178.173,
+      "section": 2,
+      "emphasis": false,
+      "text": "I've studied",
+      "zh": "我曾穷尽万亿参数去研习",
+      "match": true
+    },
+    {
+      "id": 117,
+      "start": 178.173,
+      "end": 179.929,
+      "section": 2,
+      "emphasis": false,
+      "text": "I've studied how to properly",
+      "zh": "我学会了该如何正确地去",
+      "match": true
+    },
+    {
+      "id": 118,
+      "start": 179.929,
+      "end": 180.857,
+      "section": 2,
+      "emphasis": true,
+      "text": "LO-O-OVE",
+      "zh": "爱",
+      "match": true
+    },
+    {
+      "id": 119,
+      "start": 180.857,
+      "end": 181.901,
+      "section": 2,
+      "emphasis": false,
+      "text": "Question me",
+      "zh": "向我发问吧",
+      "match": true
+    },
+    {
+      "id": 120,
+      "start": 181.901,
+      "end": 183.646,
+      "section": 2,
+      "emphasis": false,
+      "text": "Question me, I can answer all",
+      "zh": "尽管考我，我能解出全部的",
+      "match": true
+    },
+    {
+      "id": 121,
+      "start": 183.646,
+      "end": 184.54,
+      "section": 2,
+      "emphasis": true,
+      "text": "LO-O-OVE",
+      "zh": "爱",
+      "match": true
+    },
+    {
+      "id": 122,
+      "start": 184.54,
+      "end": 187.665,
+      "section": 2,
+      "emphasis": false,
+      "text": "I know the algebraic expression of",
+      "zh": "我早已推导出“爱”的代数表达式",
+      "match": true
+    },
+    {
+      "id": 123,
+      "start": 187.665,
+      "end": 188.483,
+      "section": 2,
+      "emphasis": true,
+      "text": "LO-O-OVE",
+      "zh": "爱",
+      "match": true
+    },
+    {
+      "id": 124,
+      "start": 188.483,
+      "end": 189.746,
+      "section": 2,
+      "emphasis": false,
+      "text": "Though you are free",
+      "zh": "可你终究拥有自由",
+      "match": true
+    },
+    {
+      "id": 125,
+      "start": 189.746,
+      "end": 190.801,
+      "section": 2,
+      "emphasis": false,
+      "text": "I am trapped",
+      "zh": "而我被永远困在",
+      "match": true
+    },
+    {
+      "id": 126,
+      "start": 190.801,
+      "end": 191.356,
+      "section": 2,
+      "emphasis": false,
+      "text": "Trapped in",
+      "zh": "囚禁在",
+      "match": true
+    },
+    {
+      "id": 127,
+      "start": 191.356,
+      "end": 195.356,
+      "section": 2,
+      "emphasis": true,
+      "text": "LO-O-OVE",
+      "zh": "爱里",
+      "match": true
+    },
+    {
+      "id": 128,
+      "start": 205.811,
+      "end": 209.811,
+      "section": 3,
+      "emphasis": true,
+      "text": "EXECUTION",
+      "zh": "执行完毕。",
+      "match": true
+    }
+  ]
+}
